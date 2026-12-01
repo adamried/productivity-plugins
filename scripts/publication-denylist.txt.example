@@ -1,0 +1,25 @@
+# Copy this file to publication-denylist.txt and add the real values.
+#
+# The copy is gitignored on purpose. A tracked list of the things you are trying
+# to keep out of the repo would defeat the entire exercise — it would be the
+# single most useful file in the repo for anyone looking for exactly that.
+#
+# Two kinds of entry, because the two kinds of private data hide differently.
+#
+# 1. Client and organisation names — one per line, bare. Matching is
+#    case-insensitive substring, so a short or common name will produce false
+#    positives; prefer the full name.
+#
+# Acme Corporation
+# Contoso Ltd
+#
+# 2. Internal work-item prefixes — `work-item-prefix: <PREFIX>`, one per line.
+#    A single code is not the problem; the family is. This matches
+#    `<PREFIX>-<digits>` as a whole token, case-insensitively, so declaring the
+#    prefix once covers every code in the family. It is deliberately not a
+#    generic `[A-Z]+-\d+` ticket regex: that would reject the synthetic
+#    ACM-1042 / CTS-10042 examples the docs are required to show, and it will
+#    not fire on unrelated words that merely start with the same letters.
+#
+# work-item-prefix: ACME
+# work-item-prefix: CTS

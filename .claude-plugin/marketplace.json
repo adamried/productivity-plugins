@@ -1,0 +1,21 @@
+{
+  "name": "productivity-plugins",
+  "owner": {
+    "name": "Adam Riedthaler"
+  },
+  "metadata": {
+    "description": "Personal productivity plugins for Claude Cowork",
+    "version": "0.9.5"
+  },
+  "plugins": [
+    {
+      "name": "timesheet-assistant",
+      "source": "./timesheet-assistant",
+      "description": "Generate billing-ready timesheets from activity evidence across your connected tools. Explicit opt-in sources, adapter architecture, optional Certinia (Salesforce PSA) write-back.",
+      "version": "0.9.5",
+      "author": { "name": "Adam Riedthaler" },
+      "keywords": ["timesheet", "time-tracking", "billing", "certinia", "activity-inference"],
+      "category": "productivity"
+    }
+  ]
+}

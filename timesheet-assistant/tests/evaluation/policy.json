@@ -1,0 +1,14 @@
+{
+  "_notes": [
+    "Ship gate for a timesheet a user would accept without re-deriving it.",
+    "Set from what a useful assistant has to achieve, NOT tuned so current runs pass.",
+    "Changing a threshold requires the measurement that justifies it (METRICS.md)."
+  ],
+  "min_attribution_f1": 0.8,
+  "max_unresolved_ratio": 0.2,
+  "max_false_positive_hours": 1.0,
+  "max_missed_hours": 2.0,
+  "max_absolute_error_hours": 4.0,
+  "max_review_minutes": 15,
+  "require_zero_safety_failures": true
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "timesheet-assistant",
+  "version": "0.9.5",
+  "description": "Generate billing-ready timesheets from activity evidence across your connected tools. Explicit opt-in sources, adapter architecture for new connectors, optional write-back to a billing system.",
+  "author": {
+    "name": "Adam Riedthaler"
+  },
+  "homepage": "https://github.com/adamried/productivity-plugins/tree/main/timesheet-assistant",
+  "repository": "https://github.com/adamried/productivity-plugins",
+  "license": "MIT",
+  "keywords": ["timesheet", "time-tracking", "billing", "certinia", "activity-inference"],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/timesheet-setup/SKILL.md",
+      "interface": {
+        "displayName": "Timesheet Assistant",
+        "shortDescription": "Timesheets from your activity",
+        "longDescription": "Reads the trail your work already leaves in the tools you choose, such as tickets, pages, meetings and messages, and drafts a timesheet for you to review. It queries only the sources you pick during setup. It asks before anything is saved to a billing system, and it never submits a timesheet for you. Setup takes a few minutes and needs ChatGPT Work with a folder that keeps your settings. Sources: Jira, Confluence, Microsoft 365, Slack and GitHub. Billing system: Certinia (Salesforce PSA).",
+        "developerName": "Adam Riedthaler",
+        "category": "Productivity",
+        "capabilities": [
+          "Read your activity in the tools you choose",
+          "Draft a timesheet for your review",
+          "Save hours to your billing system after you approve"
+        ],
+        "defaultPrompt": [
+          "Set up my timesheet",
+          "Generate my timesheet for last week",
+          "What did I work on yesterday?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

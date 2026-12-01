@@ -1,0 +1,24 @@
+.DS_Store
+
+# Private work data. Collected evidence, and the adjudicated answer keys that
+# grade it — a key is a real person's billable week against real internal
+# project codes. Both stay local; see PUBLICATION.md.
+timesheet-assistant/tests/evaluation/runs/
+timesheet-assistant/tests/evaluation/truth/*.json
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local Claude Code machine settings (absolute paths, per-machine).
+.claude/settings.local.json
+
+# Stray notes saved with their contents as the filename; these hold real client
+# tuning intent (padding priority) and name the client in the path itself.
+# Kept out of git: they belong in a personal timesheet-config/, not here.
+timesheet-assistant/docs/CE - *.md
+
+# The local list of client names check_publication.py screens tracked files
+# against. Never tracked — a committed list of the names we are keeping out of
+# the repo would be the most useful file here for anyone looking for them.
+scripts/publication-denylist.txt

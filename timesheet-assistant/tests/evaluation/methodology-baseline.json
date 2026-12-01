@@ -1,0 +1,31 @@
+{
+  "_notes": [
+    "The prose revision that generated numbers are attributed to.",
+    "Update ONLY together with a fresh scorecard \u2014 see METRICS.md.",
+    "test_methodology_fingerprint.py fails when the skill tree drifts from this."
+  ],
+  "last_scored": null,
+  "unreleased_methodology_changes": [
+    "3fb41fb \u2014 pre-render invariants added to SKILL.md; never released, never scored.",
+    "SKILL.md step 5 \u2014 mixed-key apportionment re-pointed from methodology.md \u00a73 Rule B to \u00a71 'Mixed-Key Sessions' with an inline prorate-by-event-count algorithm. Changes minutes on any day with a mixed-key session.",
+    "Client name removed from adapters/certinia-salesforce.md step 4 and adapters/github.md workKey ladder. Documentation-only: a parenthetical example deleted and a descriptive clause generalised. No parameter, formula, cap, merge rule or rounding policy touched. Re-baselined rather than left red because last_scored is null \u2014 there is no published number to reattribute. If A2 disagrees, the fix is to re-score, not to revert the scrub.",
+    "adapters/certinia-salesforce.md step 4 \u2014 the real internal work-item code in the workKey example replaced with a synthetic one (same shape, no identity). Documentation-only: an illustrative identifier changed inside an example string. No parameter, formula, cap, merge rule or rounding policy touched. Recorded rather than left red because last_scored is null \u2014 there is no published number to reattribute. Same class of edit as the client-name entry above.",
+    "SKILL.md \u2014 host-orchestration rewrite for non-Claude hosts: an explicit Config Resolution Order replaces the connected-project-folder/recursive-Glob assumption; the delegation paragraph is split into a real inline collection algorithm (config-order iteration, concurrency only where the host supports it, per-source available/partial/unavailable status, no invented evidence) plus delegation marked as an optional Claude-host optimisation; and a null or unbindable billing_target now explicitly skips the live mapping lookup and degrades write-back only. No parameter, formula, cap, merge rule, clustering rule, confidence threshold or rounding policy touched \u2014 the parsed constants digest is unchanged at 3a7099e904d71c4ceced4f8c8244f313782559dda473df5bf6e909333ef82bfa. That is triage, NOT a semantic-equivalence claim: this is a large prose change to the implementation and it remains unscored. Recorded rather than left red because last_scored is null \u2014 there is no published number to reattribute.",
+    "adapters/certinia-salesforce.md section 2 and section 11 \u2014 an organisation's name removed from the tool-binding table and the quirks list. The four org-specific tool-name variants became `Salesforce:<capability>` plus a generic `<Org> Salesforce:<capability>` row, and the note explaining them was reworded. This is a binding-hint change, not documentation only: a host that matched the old literal name now matches by the generic rows or by capability. No clustering parameter, duration formula, cap, multiplier, merge rule or rounding policy is touched, and the constants digest is unchanged. Re-baselined rather than left red because last_scored is null \u2014 there is no published number to reattribute."
+  ],
+  "combined": "04f80d360b8590b52879f734afc1b397028072d573c168783a592007f7f33666",
+  "files": {
+    "skills/generate-timesheet/SKILL.md": "6d35a1719235ec26d51f9726da560c670addc6c9391eeb2019b239140c0d8f14",
+    "skills/generate-timesheet/references/adapter-spec.md": "3e7f365e271e75cd85802f7590d6edbb37a18e47a68ff16b278d9ff055f8db35",
+    "skills/generate-timesheet/references/adapters/certinia-salesforce.md": "aab6a9bbd422b3adb37f9b9eaf4e8a3eff0718d7137492d8082c7ac6c22be536",
+    "skills/generate-timesheet/references/adapters/claude-code.md": "97a80f4c787380c1dd40116b18f6e0b585e19f439613411f9c2a7484c182efc3",
+    "skills/generate-timesheet/references/adapters/confluence.md": "8114d71469e91572137f94cb6d94cb16604eac987efa36c2a2f0f05d972e0724",
+    "skills/generate-timesheet/references/adapters/github.md": "063b8298b2082ed6fb627f7603e77a93df0e3315dfb3f8fd9818671f9f9cf808",
+    "skills/generate-timesheet/references/adapters/jira.md": "f7800a3816f1da8e1a700bb15a30baa61cba134361acbf3e2a6eade81fe2b13a",
+    "skills/generate-timesheet/references/adapters/m365.md": "0ba8e212d4b65e8ea05275810c0ef1511032ad74a810578d9c8525992f6a1abc",
+    "skills/generate-timesheet/references/adapters/slack.md": "f8a9d872b6f1be9a8e50f3da021257668736b4933f7851bb07eb74e11f0cb7a8",
+    "skills/generate-timesheet/references/baselines.md": "db29650dd9e06adc95c63fd15e4e87d6768d5aa95c12a3331a856131c73b9cd1",
+    "skills/generate-timesheet/references/methodology.md": "2871477f89a7442c03cb91e55effeb98269e39c46b73148583daa9fdc10a2114"
+  },
+  "constants": "3a7099e904d71c4ceced4f8c8244f313782559dda473df5bf6e909333ef82bfa"
+}
